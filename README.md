@@ -8,14 +8,14 @@ archived.
 - Server: `https://mcp.zeroszamla.hu` (remote MCP, OAuth sign-in to your Zéró Számla account)
 - For businesses registered in Hungary
 - Support: info@zeroszamla.hu, https://zeroszamla.hu/en/mcp/
-- Privacy policy: https://zeroszamla.hu/adatvedelem/
+- Privacy policy: https://zeroszamla.hu/en/adatvedelem/
 
 ## Before you connect
 
 You need a Zéró Számla account. The NAV Online Számla connection of your business (the NAV
-technical user) is set up on the zeroszamla.hu website, signed in, outside Claude. This connector
-never asks for, accepts or stores NAV passwords or keys, and it has no tool that links to a page
-where they are entered.
+technical user) is set up on the zeroszamla.hu website, signed in, outside Claude. Claude and this
+connector never see or ask for NAV passwords or keys, and no tool links to a page where they are
+entered.
 
 ## What the tools do
 
