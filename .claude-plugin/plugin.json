@@ -1,0 +1,13 @@
+{
+  "name": "zero-szamla",
+  "version": "1.0.0",
+  "description": "Create and manage Hungarian invoices",
+  "author": {
+    "name": "DEROR, LLC",
+    "email": "info@zeroszamla.hu",
+    "url": "https://zeroszamla.hu/"
+  },
+  "homepage": "https://zeroszamla.hu/en/mcp/",
+  "license": "MIT",
+  "keywords": ["invoice", "receipt", "Hungary", "NAV", "számla"]
+}
